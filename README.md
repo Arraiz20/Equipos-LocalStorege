@@ -1,0 +1,2 @@
+# Equipos-LocalStorege
+NexusMDE
